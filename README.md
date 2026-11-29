@@ -1,15 +1,15 @@
-# Portafolio de Resolución de Desafíos CTF — Ciberseguridad Avanzada
+# Portafolio Completo de Resolución de Desafíos CTF (9/9) — Ciberseguridad Avanzada
 
-Repositorio académico con los informes técnicos individuales de resolución **Capture The Flag (CTF)** y laboratorios prácticos de seguridad ofensiva/defensiva ejecutados exclusivamente en entornos locales, aislados y autorizados.
+Repositorio académico con la totalidad de los **9 desafíos Capture The Flag (CTF) y laboratorios prácticos** del curso resueltos, verificados y documentados en entornos locales, aislados y autorizados.
 
-Cada carpeta incluye:
-- **Informe renderizado en GitHub (`README.md`)** con las capturas incrustadas para revisión inmediata en el navegador.
-- **Informe Técnico descargable en Word (`.docx`)** estructurado con los **11 apartados oficiales de la Pauta de Evaluación Docente (100 puntos)**.
+Cada carpeta contiene:
+- **Informe renderizado en GitHub (`README.md`)** con las capturas incrustadas para revisión directa en el navegador.
+- **Informe Técnico descargable en Word (`.docx`)** estructurado íntegramente según los **11 apartados oficiales de la Pauta de Evaluación Docente (100 puntos)**.
 - **Carpeta `evidencias/`** con todas las capturas en formato `.png`.
 
 ---
 
-## Índice de Desafíos Resueltos
+## Índice General de Desafíos (9/9)
 
 | # | Desafío / Carpeta | Herramientas Principales | Hallazgo / Bandera Validada |
 |---|---|---|---|
@@ -20,7 +20,8 @@ Cada carpeta incluye:
 | 05 | [**SQL Injection — 2 Niveles (`sqli-aula2`)**](./05_SQL_Injection_Docker/) | Docker Compose, PHP `PDO`, MariaDB | `AULA{BUSQUEDA_ALTERADA}` y `AULA{LOGIN_SIN_CLAVE}` |
 | 06 | [**Captura de Login HTTP No Seguro**](./06_Wireshark_HTTP_Login/) | Wireshark (`http.request.method == "POST"`) | Credenciales `admin` / `admin123` + mitigación TLS |
 | 07 | [**La FLAG perdida (Proxy HTTP)**](./07_Burp_Suite_Seguridad_Web/) | Burp Suite Community (`Proxy -> Pretty`) | Auditoría de petición `POST` y remediación `PDO` |
-| 08 | [**Operación Anatidae (`20261006_143910.jpg`)**](./08_ExifTool_Operacion_Anatidae/) | `exiftool`, `sha256sum` | Análisis temporal, óptico, GPS y detección de *stripping* |
+| 08 | [**Operación Anatidae (`20261006_143910.jpg`)**](./08_ExifTool_Operacion_Anatidae/) | `exiftool`, `sha256sum` | `SM-S918B`, `-29.9027, -71.2520`, `Adobe Photoshop 25.0 (Windows)` |
+| 09 | [**ORION-7 (`Gobuster`)**](./09_Gobuster_ORION_7/) | `gobuster` (`dir`, `-x bak`, `-a`), `curl`, `base64` | `FLAG{n4d4_3st4_0cult0}` |
 
 ---
 
