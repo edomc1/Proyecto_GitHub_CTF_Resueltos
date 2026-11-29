@@ -6,9 +6,9 @@
 | Campo Oficial de la Pauta | Información del Equipo |
 |---|---|
 | **Nombre del desafío** | Desafío CTF: ORION-7 (Enumeración de Contenido Web con Gobuster) |
-| **Integrantes** | Eduardo *(completar apellidos / equipo)* |
+| **Integrantes** | Eduardo Manzano Castillo |
 | **Curso / Asignatura** | Ciberseguridad Avanzada — Ethical Hacking |
-| **Fecha** | 28-11-2026 |
+| **Fecha** | 04-11-2026 |
 
 ## 2. Introducción
 El desafío ORION-7 simula el portal público en migración de una instalación subterránea ficticia desplegada localmente en Docker (http://localhost:8080). El objetivo es descubrir recursos no enlazados dejados por el operador K. Vidal mediante enumeración externa con Gobuster y reconstruir la FLAG dividida en tres fragmentos: FLAG{fragmento1_fragmento2_fragmento3}.

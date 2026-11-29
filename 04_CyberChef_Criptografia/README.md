@@ -6,9 +6,9 @@
 | Campo Oficial de la Pauta | Información del Equipo |
 |---|---|
 | **Nombre del desafío** | Desafíos CTF: Criptografía y Deofuscación con CyberChef |
-| **Integrantes** | Eduardo *(completar apellidos / equipo)* |
+| **Integrantes** | Eduardo Manzano Castillo |
 | **Curso / Asignatura** | Ciberseguridad Avanzada — Ethical Hacking |
-| **Fecha** | 28-11-2026 |
+| **Fecha** | 04-11-2026 |
 
 ## 2. Introducción
 El reto comprende tres cadenas interceptadas con niveles crecientes de dificultad (Fácil, Medio y Difícil). El objetivo es identificar las capas de codificación y cifrado en CyberChef para recuperar las tres banderas con formato estándar FLAG{...}.

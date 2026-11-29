@@ -6,9 +6,9 @@
 | Campo Oficial de la Pauta | Información del Equipo |
 |---|---|
 | **Nombre del desafío** | Auditoría de Autenticación HTTP mediante Proxy Interceptor (Burp Suite) |
-| **Integrantes** | Eduardo *(completar apellidos / equipo)* |
+| **Integrantes** | Eduardo Manzano Castillo |
 | **Curso / Asignatura** | Ciberseguridad Avanzada — Ethical Hacking |
-| **Fecha** | 28-11-2026 |
+| **Fecha** | 04-11-2026 |
 
 ## 2. Introducción
 El desafío «La FLAG perdida» plantea examinar mediante Burp Suite Community Edition el flujo HTTP POST de un panel de acceso de laboratorio para comprender cómo un proxy local intercepta parámetros enviados por el navegador y por qué el backend no debe concatenar el campo username en consultas SQL.

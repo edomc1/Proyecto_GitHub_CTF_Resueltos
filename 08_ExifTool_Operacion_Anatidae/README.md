@@ -6,9 +6,9 @@
 | Campo Oficial de la Pauta | Información del Equipo |
 |---|---|
 | **Nombre del desafío** | Operación Anatidae: La Huella Digital del Pato (Análisis Forense con ExifTool) |
-| **Integrantes** | Eduardo *(completar apellidos / equipo)* |
+| **Integrantes** | Eduardo Manzano Castillo |
 | **Curso / Asignatura** | Ciberseguridad Avanzada — Ethical Hacking |
-| **Fecha** | 28-11-2026 |
+| **Fecha** | 04-11-2026 |
 
 ## 2. Introducción
 Se analiza forensemente la fotografía original 20261006_143910.jpg (4.266.103 bytes, 4000x3000 px) para resolver las cuatro misiones del caso Operación Anatidae: verificación temporal respecto al nombre del archivo, identificación del hardware y parámetros ópticos, geolocalización GPS en coordenadas decimales e inspección de integridad, MakerNotes, miniaturas y edición posterior, además de construir la FLAG oculta en los metadatos.

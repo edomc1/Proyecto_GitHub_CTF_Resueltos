@@ -6,9 +6,9 @@
 | Campo Oficial de la Pauta | Información del Equipo |
 |---|---|
 | **Nombre del desafío** | Análisis de Tráfico de Red: Captura de Login HTTP No Seguro con Wireshark |
-| **Integrantes** | Eduardo *(completar apellidos / equipo)* |
+| **Integrantes** | Eduardo Manzano Castillo |
 | **Curso / Asignatura** | Ciberseguridad Avanzada — Ethical Hacking |
-| **Fecha** | 28-11-2026 |
+| **Fecha** | 04-11-2026 |
 
 ## 2. Introducción
 El desafío consiste en levantar un servidor HTTP local de prueba (Codigo_levantar_http_local.py en el puerto 8090), capturar en vivo con Wireshark un inicio de sesión y demostrar cómo viajan expuestas las credenciales cuando no existe cifrado TLS.

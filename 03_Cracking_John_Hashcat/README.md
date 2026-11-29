@@ -6,9 +6,9 @@
 | Campo Oficial de la Pauta | Información del Equipo |
 |---|---|
 | **Nombre del desafío** | Auditoría de Contraseñas en Kali Linux (John the Ripper y Hashcat) |
-| **Integrantes** | Eduardo *(completar apellidos / equipo)* |
+| **Integrantes** | Eduardo Manzano Castillo |
 | **Curso / Asignatura** | Ciberseguridad Avanzada — Ethical Hacking |
-| **Fecha** | 28-11-2026 |
+| **Fecha** | 04-11-2026 |
 
 ## 2. Introducción
 El laboratorio consta de dos retos complementarios: (1) extraer y recuperar mediante ataque de diccionario con John the Ripper la clave de un archivo comprimido protegido (secreto.zip), y (2) recuperar sin diccionario una contraseña corporativa almacenada en h2.txt aplicando un ataque de máscara en Hashcat.

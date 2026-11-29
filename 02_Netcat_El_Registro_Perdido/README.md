@@ -6,9 +6,9 @@
 | Campo Oficial de la Pauta | Información del Equipo |
 |---|---|
 | **Nombre del desafío** | Desafío «El registro perdido» (Enumeración e interacción TCP con Netcat) |
-| **Integrantes** | Eduardo *(completar apellidos / equipo)* |
+| **Integrantes** | Eduardo Manzano Castillo |
 | **Curso / Asignatura** | Ciberseguridad Avanzada — Ethical Hacking |
-| **Fecha** | 28-11-2026 |
+| **Fecha** | 04-11-2026 |
 
 ## 2. Introducción
 El desafío plantea descubrir un servicio de texto local ejecutándose en 127.0.0.1 dentro del rango autorizado de puertos TCP 4644–4648 y dialogar con su protocolo mediante Netcat para localizar un registro lógico y obtener la FLAG.

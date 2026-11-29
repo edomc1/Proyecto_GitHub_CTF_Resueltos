@@ -6,9 +6,9 @@
 | Campo Oficial de la Pauta | Información del Equipo |
 |---|---|
 | **Nombre del desafío** | CTF: La evidencia perdida (Análisis estático: file y strings) |
-| **Integrantes** | Eduardo *(completar apellidos / equipo)* |
+| **Integrantes** | Eduardo Manzano Castillo |
 | **Curso / Asignatura** | Ciberseguridad Avanzada — Ethical Hacking |
-| **Fecha** | 28-11-2026 |
+| **Fecha** | 04-11-2026 |
 
 ## 2. Introducción
 Se analiza el artefacto evidence.bin recuperado de un laboratorio, bajo la restricción estricta de emplear únicamente análisis estático en Linux sin ejecutar el archivo, con el objetivo de determinar su verdadero formato y recuperar las dos banderas ocultas (FLAG 1 y FLAG 2).

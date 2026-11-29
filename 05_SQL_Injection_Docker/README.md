@@ -6,9 +6,9 @@
 | Campo Oficial de la Pauta | Información del Equipo |
 |---|---|
 | **Nombre del desafío** | Laboratorio SQL Injection de Dos Niveles (Docker + PHP PDO + MariaDB) |
-| **Integrantes** | Eduardo *(completar apellidos / equipo)* |
+| **Integrantes** | Eduardo Manzano Castillo |
 | **Curso / Asignatura** | Ciberseguridad Avanzada — Ethical Hacking |
-| **Fecha** | 28-11-2026 |
+| **Fecha** | 04-11-2026 |
 
 ## 2. Introducción
 El laboratorio despliega mediante Docker Compose una aplicación PHP 8.3 y MariaDB 11.4 estrictamente en localhost (127.0.0.1:8080) para analizar dos vulnerabilidades clásicas de inyección SQL (alteración de filtro WHERE/LIKE en catálogo y omisión de autenticación) y contrastarlas con consultas preparadas PDO.
