@@ -1,37 +1,29 @@
 # Portafolio de Resolución de Desafíos CTF — Ciberseguridad Avanzada
 
-Repositorio académico con los informes técnicos individuales de resolución Capture The Flag (CTF) y laboratorios prácticos de seguridad ofensiva/defensiva ejecutados exclusivamente en entornos locales, aislados y autorizados.
+Repositorio académico con los informes técnicos individuales de resolución **Capture The Flag (CTF)** y laboratorios prácticos de seguridad ofensiva/defensiva ejecutados exclusivamente en entornos locales, aislados y autorizados.
 
-Cada carpeta contiene su propio **Informe Técnico en formato Word (`.docx`) estructurado íntegramente según los 11 apartados oficiales de la Pauta de Evaluación Docente (100 puntos)** junto con sus respectivas evidencias gráficas (`.png`).
-
----
-
-## Estructura del Repositorio
-
-| # | Carpeta | Desafío / Laboratorio | Herramientas Principales | Estado / Hallazgo Clave |
-|---|---|---|---|---|
-| 01 | `01_Strings_File_Evidencia_Perdida/` | **CTF: La evidencia perdida** (`evidence.bin`) | `file`, `strings`, `readelf`, `nm`, `xxd` | `FLAG{ELF_DESCUBIERTO}` y `FLAG{STRINGS_ENCONTRO_LA_EVIDENCIA}` |
-| 02 | `02_Netcat_El_Registro_Perdido/` | **El registro perdido** (`servidor_ctf.py`) | `nc` (Netcat), `python3` | Puerto `4646/TCP` — `FLAG{consulta_el_servicio_2026}` |
-| 03 | `03_Cracking_John_Hashcat/` | **Auditoría de Contraseñas** (`secreto.zip`, `h2.txt`) | `zip2john`, `john`, `hashcat` | `Panda123` (Reto 1) y `Zebras42` (Reto 2, `-m 1800 -a 3`) |
-| 04 | `04_CyberChef_Criptografia/` | **Criptografía Multicapa** (3 niveles) | CyberChef (`Base64`, `Hex`, `XOR`, `Vigenère`) | 3 banderas `FLAG{...}` recuperadas |
-| 05 | `05_SQL_Injection_Docker/` | **SQL Injection — 2 Niveles** (`sqli-aula2`) | Docker Compose, PHP `PDO`, MariaDB | `AULA{BUSQUEDA_ALTERADA}` y `AULA{LOGIN_SIN_CLAVE}` + remediación PDO |
-| 06 | `06_Wireshark_HTTP_Login/` | **Captura de Login HTTP No Seguro** | Wireshark (`http.request.method == "POST"`) | Credenciales expuestas (`admin` / `admin123`) + mitigación TLS |
-| 07 | `07_Burp_Suite_Seguridad_Web/` | **La FLAG perdida** (Proxy HTTP) | Burp Suite Community (`Proxy -> Pretty`) | Análisis de intercepción POST y consultas parametrizadas |
-| 08 | `08_ExifTool_Operacion_Anatidae/` | **Operación Anatidae** (`20261006_143910.jpg`) | `exiftool`, `sha256sum` | Auditoría temporal, óptica, GPS y detección de *stripping*/recodificación |
+Cada carpeta incluye:
+- **Informe renderizado en GitHub (`README.md`)** con las capturas incrustadas para revisión inmediata en el navegador.
+- **Informe Técnico descargable en Word (`.docx`)** estructurado con los **11 apartados oficiales de la Pauta de Evaluación Docente (100 puntos)**.
+- **Carpeta `evidencias/`** con todas las capturas en formato `.png`.
 
 ---
 
-## Cumplimiento de la Pauta Docente (100 pts)
+## Índice de Desafíos Resueltos
 
-Todos los documentos `.docx` incluyen de forma estandarizada:
-1. **Portada** (Desafío, integrantes, asignatura, docente y fecha)
-2. **Introducción**
-3. **Análisis inicial** (Observaciones forenses, hashes e hipótesis)
-4. **Herramientas utilizadas** (Función, justificación y resultado)
-5. **Metodología de resolución** (Comandos, parámetros, salidas e interpretación)
-6. **Evidencias** (Capturas integradas paso a paso)
-7. **Uso de pistas**
-8. **Obtención y validación de la FLAG / Hallazgos**
-9. **Análisis del proceso y mitigación en entornos reales**
-10. **Análisis ético y marco legal** (Uso autorizado y Ley N.º 21.459 en Chile)
-11. **Conclusiones**
+| # | Desafío / Carpeta | Herramientas Principales | Hallazgo / Bandera Validada |
+|---|---|---|---|
+| 01 | [**CTF: La evidencia perdida (`evidence.bin`)**](./01_Strings_File_Evidencia_Perdida/) | `file`, `strings`, `readelf`, `nm`, `xxd` | `FLAG{ELF_DESCUBIERTO}` y `FLAG{STRINGS_ENCONTRO_LA_EVIDENCIA}` |
+| 02 | [**El registro perdido (`servidor_ctf.py`)**](./02_Netcat_El_Registro_Perdido/) | `nc` (Netcat), `python3` | Puerto `4646/TCP` — `FLAG{consulta_el_servicio_2026}` |
+| 03 | [**Auditoría de Contraseñas (`secreto.zip` y `h2.txt`)**](./03_Cracking_John_Hashcat/) | `zip2john`, `john`, `hashcat` | `Panda123` y `Zebras42` (`-m 1800 -a 3`) |
+| 04 | [**Criptografía Multicapa con CyberChef**](./04_CyberChef_Criptografia/) | CyberChef (`Base64`, `Hex`, `XOR`, `Vigenère`) | `FLAG{cyb3r_ch3f_m4st3r}`, `FLAG{v1g3n3r3_m4st3r}`, `FLAG{mult1_l4y3r_h4ck3r}` |
+| 05 | [**SQL Injection — 2 Niveles (`sqli-aula2`)**](./05_SQL_Injection_Docker/) | Docker Compose, PHP `PDO`, MariaDB | `AULA{BUSQUEDA_ALTERADA}` y `AULA{LOGIN_SIN_CLAVE}` |
+| 06 | [**Captura de Login HTTP No Seguro**](./06_Wireshark_HTTP_Login/) | Wireshark (`http.request.method == "POST"`) | Credenciales `admin` / `admin123` + mitigación TLS |
+| 07 | [**La FLAG perdida (Proxy HTTP)**](./07_Burp_Suite_Seguridad_Web/) | Burp Suite Community (`Proxy -> Pretty`) | Auditoría de petición `POST` y remediación `PDO` |
+| 08 | [**Operación Anatidae (`20261006_143910.jpg`)**](./08_ExifTool_Operacion_Anatidae/) | `exiftool`, `sha256sum` | Análisis temporal, óptico, GPS y detección de *stripping* |
+
+---
+
+## Estructura Evaluativa Aplicada (Pauta Oficial — 100 pts)
+
+1. **Portada** · 2. **Introducción** · 3. **Análisis inicial** · 4. **Herramientas utilizadas** · 5. **Metodología de resolución** · 6. **Evidencias** · 7. **Uso de pistas** · 8. **Obtención y validación de la FLAG** · 9. **Análisis del proceso y mitigación** · 10. **Análisis ético (Ley 21.459)** · 11. **Conclusiones**.
