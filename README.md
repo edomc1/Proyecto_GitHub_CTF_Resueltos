@@ -19,7 +19,7 @@ Cada carpeta contiene:
 | 04 | [**Criptografía Multicapa con CyberChef**](./04_CyberChef_Criptografia/) | CyberChef (`Base64`, `Hex`, `XOR`, `Vigenère`) | `FLAG{cyb3r_ch3f_m4st3r}`, `FLAG{v1g3n3r3_m4st3r}`, `FLAG{mult1_l4y3r_h4ck3r}` |
 | 05 | [**SQL Injection — 2 Niveles (`sqli-aula2`)**](./05_SQL_Injection_Docker/) | Docker Compose, PHP `PDO`, MariaDB | `AULA{BUSQUEDA_ALTERADA}` y `AULA{LOGIN_SIN_CLAVE}` |
 | 06 | [**Captura de Login HTTP No Seguro**](./06_Wireshark_HTTP_Login/) | Wireshark (`http.request.method == "POST"`) | Credenciales `admin` / `admin123` + mitigación TLS |
-| 07 | [**La FLAG perdida (Proxy HTTP)**](./07_Burp_Suite_Seguridad_Web/) | Burp Suite Community (`Proxy -> Pretty`) | Auditoría de petición `POST` y remediación `PDO` |
+| 07 | [**La FLAG perdida (Proxy HTTP)**](./07_Burp_Suite_Seguridad_Web/) | Burp Suite Community (`Proxy -> Pretty`) | `CTF{PHP_SQLi_Byp4ss_M4st3r}` |
 | 08 | [**Operación Anatidae (`20261006_143910.jpg`)**](./08_ExifTool_Operacion_Anatidae/) | `exiftool`, `sha256sum` | `SM-S918B`, `-29.9027, -71.2520`, `Adobe Photoshop 25.0 (Windows)` |
 | 09 | [**ORION-7 (`Gobuster`)**](./09_Gobuster_ORION_7/) | `gobuster` (`dir`, `-x bak`, `-a`), `curl`, `base64` | `FLAG{n4d4_3st4_0cult0}` |
 
