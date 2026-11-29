@@ -4,7 +4,7 @@ Repositorio con la totalidad de los **9 desafíos Capture The Flag (CTF) y labor
 
 Cada carpeta contiene:
 - **Informe renderizado en GitHub (`README.md`)** con las capturas incrustadas para revisión directa en el navegador.
-- **Informe Técnico descargable en Word (`.docx`)** estructurado íntegramente según los **11 apartados oficiales de la Pauta de Evaluación Docente (100 puntos)**.
+- **Informe Técnico descargable en Word (`.docx`)** con el procedimiento completo de análisis, comandos, evidencias y mitigación.
 - **Carpeta `evidencias/`** con todas las capturas en formato `.png`.
 
 ---
@@ -22,9 +22,3 @@ Cada carpeta contiene:
 | 07 | [**La FLAG perdida (Proxy HTTP)**](./07_Burp_Suite_Seguridad_Web/) | Burp Suite Community (`Proxy -> Pretty`) | `CTF{PHP_SQLi_Byp4ss_M4st3r}` |
 | 08 | [**Operación Anatidae (`20261006_143910.jpg`)**](./08_ExifTool_Operacion_Anatidae/) | `exiftool`, `sha256sum` | `SM-S918B`, `-29.9027, -71.2520`, `Adobe Photoshop 25.0 (Windows)` |
 | 09 | [**ORION-7 (`Gobuster`)**](./09_Gobuster_ORION_7/) | `gobuster` (`dir`, `-x bak`, `-a`), `curl`, `base64` | `FLAG{n4d4_3st4_0cult0}` |
-
----
-
-## Estructura Evaluativa Aplicada (Pauta Oficial — 100 pts)
-
-1. **Portada** · 2. **Introducción** · 3. **Análisis inicial** · 4. **Herramientas utilizadas** · 5. **Metodología de resolución** · 6. **Evidencias** · 7. **Uso de pistas** · 8. **Obtención y validación de la FLAG** · 9. **Análisis del proceso y mitigación** · 10. **Análisis ético (Ley 21.459)** · 11. **Conclusiones**.

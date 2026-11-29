@@ -1,9 +1,9 @@
 # La FLAG perdida (Seguridad Web y Auditoría HTTP con Burp Suite)
 
-> **Documento Word descargable (formato oficial):** [`Informe_Resolucion_CTF_Burp_Suite.docx`](./Informe_Resolucion_CTF_Burp_Suite.docx)
+> **Informe técnico en Word:** [`Informe_Resolucion_CTF_Burp_Suite.docx`](./Informe_Resolucion_CTF_Burp_Suite.docx)
 
 ## 1. Portada
-| Campo Oficial de la Pauta | Información del Equipo |
+| Campo | Detalle |
 |---|---|
 | **Nombre del desafío** | La FLAG perdida (Seguridad Web y Auditoría HTTP con Burp Suite) |
 | **Integrantes** | Eduardo Manzano Castillo |
@@ -68,7 +68,7 @@ Tras reenviar (Forward) la solicitud modificada desde Burp Suite, el portal conf
 El ejercicio comprueba empíricamente que las restricciones del lado cliente carecen de valor defensivo frente a un proxy interceptor como Burp Suite. Mitigación real: implementar obligatoriamente consultas preparadas (PDO::prepare() con parámetros vinculados), validar credenciales en el servidor mediante password_verify() sobre hashes bcrypt/Argon2id y cifrar todo el tráfico con HTTPS/TLS.
 
 ## 10. Análisis ético
-Todas las pruebas descritas en este informe se ejecutaron estrictamente sobre el escenario académico aislado y autorizado por el docente. Aplicar técnicas de inspección forense, auditoría de contraseñas, intercepción HTTP o enumeración de servicios sobre infraestructura ajena sin consentimiento expreso y por escrito constituye un ilícito penal sancionado en Chile por la **Ley N.º 21.459 sobre Delitos Informáticos**.
+Todas las pruebas descritas en este informe se ejecutaron estrictamente sobre el entorno de laboratorio aislado y autorizado. Aplicar técnicas de inspección forense, auditoría de contraseñas, intercepción HTTP o enumeración de servicios sobre infraestructura ajena sin consentimiento expreso y por escrito constituye un ilícito penal sancionado en Chile por la **Ley N.º 21.459 sobre Delitos Informáticos**.
 
 ## 11. Conclusiones
 Burp Suite permite auditar con total visibilidad los parámetros HTTP reales que recibe un backend, evidenciando por qué la separación estricta entre código SQL y datos del usuario mediante sentencias preparadas es indispensable.

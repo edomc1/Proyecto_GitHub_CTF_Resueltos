@@ -1,9 +1,9 @@
 # Desafío CTF: ORION-7 (Enumeración de Contenido Web con Gobuster)
 
-> **Documento Word descargable (formato oficial):** [`Informe_Resolucion_CTF_Gobuster_ORION7.docx`](./Informe_Resolucion_CTF_Gobuster_ORION7.docx)
+> **Informe técnico en Word:** [`Informe_Resolucion_CTF_Gobuster_ORION7.docx`](./Informe_Resolucion_CTF_Gobuster_ORION7.docx)
 
 ## 1. Portada
-| Campo Oficial de la Pauta | Información del Equipo |
+| Campo | Detalle |
 |---|---|
 | **Nombre del desafío** | Desafío CTF: ORION-7 (Enumeración de Contenido Web con Gobuster) |
 | **Integrantes** | Eduardo Manzano Castillo |
@@ -95,7 +95,7 @@ Uniendo en orden los tres fragmentos verificados en el servidor local http://loc
 El desafío ilustró tres errores graves de seguridad por oscuridad: confiar en que rutas no enlazadas no serán descubiertas, dejar archivos .bak accesibles bajo el webroot y usar el encabezado User-Agent como control de acceso. Mitigación real: no almacenar respaldos (.bak, .old, .env) dentro del directorio público de Nginx, exigir autenticación criptográfica real (mTLS, tokens o sesiones) en lugar de filtrar por User-Agent y usar páginas de error genéricas sin información sensible.
 
 ## 10. Análisis ético
-Todas las pruebas descritas en este informe se ejecutaron estrictamente sobre el escenario académico aislado y autorizado por el docente. Aplicar técnicas de inspección forense, auditoría de contraseñas, intercepción HTTP o enumeración de servicios sobre infraestructura ajena sin consentimiento expreso y por escrito constituye un ilícito penal sancionado en Chile por la **Ley N.º 21.459 sobre Delitos Informáticos**.
+Todas las pruebas descritas en este informe se ejecutaron estrictamente sobre el entorno de laboratorio aislado y autorizado. Aplicar técnicas de inspección forense, auditoría de contraseñas, intercepción HTTP o enumeración de servicios sobre infraestructura ajena sin consentimiento expreso y por escrito constituye un ilícito penal sancionado en Chile por la **Ley N.º 21.459 sobre Delitos Informáticos**.
 
 ## 11. Conclusiones
 Gobuster demostró cómo combinar diccionarios estándar, búsqueda por extensiones (-x) y cabeceras personalizadas (-a) para auditar exhaustivamente la superficie expuesta de un servidor web.

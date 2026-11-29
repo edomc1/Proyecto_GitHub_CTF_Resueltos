@@ -1,9 +1,9 @@
 # Desafío «El registro perdido» (Enumeración e interacción TCP con Netcat)
 
-> **Documento Word descargable (formato oficial):** [`Informe_Resolucion_CTF_Netcat.docx`](./Informe_Resolucion_CTF_Netcat.docx)
+> **Informe técnico en Word:** [`Informe_Resolucion_CTF_Netcat.docx`](./Informe_Resolucion_CTF_Netcat.docx)
 
 ## 1. Portada
-| Campo Oficial de la Pauta | Información del Equipo |
+| Campo | Detalle |
 |---|---|
 | **Nombre del desafío** | Desafío «El registro perdido» (Enumeración e interacción TCP con Netcat) |
 | **Integrantes** | Eduardo Manzano Castillo |
@@ -68,7 +68,7 @@ La bandera fue devuelta por el socket TCP 127.0.0.1:4646 al ejecutar el comando 
 El timeout de 15 segundos exigía enviar los comandos con rapidez y sin errores tipográficos. Mitigación real: exigir autenticación antes de permitir comandos INFO/LEER, cifrar el transporte mediante TLS y filtrar el acceso de red con firewall.
 
 ## 10. Análisis ético
-Todas las pruebas descritas en este informe se ejecutaron estrictamente sobre el escenario académico aislado y autorizado por el docente. Aplicar técnicas de inspección forense, auditoría de contraseñas, intercepción HTTP o enumeración de servicios sobre infraestructura ajena sin consentimiento expreso y por escrito constituye un ilícito penal sancionado en Chile por la **Ley N.º 21.459 sobre Delitos Informáticos**.
+Todas las pruebas descritas en este informe se ejecutaron estrictamente sobre el entorno de laboratorio aislado y autorizado. Aplicar técnicas de inspección forense, auditoría de contraseñas, intercepción HTTP o enumeración de servicios sobre infraestructura ajena sin consentimiento expreso y por escrito constituye un ilícito penal sancionado en Chile por la **Ley N.º 21.459 sobre Delitos Informáticos**.
 
 ## 11. Conclusiones
 Netcat demostró ser una herramienta versátil para verificar disponibilidad de puertos TCP y auditar protocolos de aplicación basados en texto de manera transparente y controlada.

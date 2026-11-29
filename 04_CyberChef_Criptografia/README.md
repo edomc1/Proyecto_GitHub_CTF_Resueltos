@@ -1,9 +1,9 @@
 # Desafíos CTF: Criptografía y Deofuscación con CyberChef
 
-> **Documento Word descargable (formato oficial):** [`Informe_Resolucion_CTF_CyberChef.docx`](./Informe_Resolucion_CTF_CyberChef.docx)
+> **Informe técnico en Word:** [`Informe_Resolucion_CTF_CyberChef.docx`](./Informe_Resolucion_CTF_CyberChef.docx)
 
 ## 1. Portada
-| Campo Oficial de la Pauta | Información del Equipo |
+| Campo | Detalle |
 |---|---|
 | **Nombre del desafío** | Desafíos CTF: Criptografía y Deofuscación con CyberChef |
 | **Integrantes** | Eduardo Manzano Castillo |
@@ -75,7 +75,7 @@ Las tres banderas cumplen el formato estándar FLAG{...} y fueron verificadas de
 El ataque de texto plano conocido (cribbing con 'FLAG{') permitió deducir matemáticamente las claves XOR ('B' y 'KE') sin adivinación. Mitigación real: no confundir codificación (Base64/Hex) ni XOR de clave corta con cifrado real; utilizar AES-256-GCM o ChaCha20-Poly1305.
 
 ## 10. Análisis ético
-Todas las pruebas descritas en este informe se ejecutaron estrictamente sobre el escenario académico aislado y autorizado por el docente. Aplicar técnicas de inspección forense, auditoría de contraseñas, intercepción HTTP o enumeración de servicios sobre infraestructura ajena sin consentimiento expreso y por escrito constituye un ilícito penal sancionado en Chile por la **Ley N.º 21.459 sobre Delitos Informáticos**.
+Todas las pruebas descritas en este informe se ejecutaron estrictamente sobre el entorno de laboratorio aislado y autorizado. Aplicar técnicas de inspección forense, auditoría de contraseñas, intercepción HTTP o enumeración de servicios sobre infraestructura ajena sin consentimiento expreso y por escrito constituye un ilícito penal sancionado en Chile por la **Ley N.º 21.459 sobre Delitos Informáticos**.
 
 ## 11. Conclusiones
 Apilar múltiples capas de codificación y cifrados clásicos no aporta seguridad criptográfica real frente a un análisis estructurado.

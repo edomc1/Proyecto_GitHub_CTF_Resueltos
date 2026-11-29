@@ -1,9 +1,9 @@
 # Auditoría de Contraseñas en Kali Linux (John the Ripper y Hashcat)
 
-> **Documento Word descargable (formato oficial):** [`Informe_Resolucion_CTF_Cracking_John_Hashcat.docx`](./Informe_Resolucion_CTF_Cracking_John_Hashcat.docx)
+> **Informe técnico en Word:** [`Informe_Resolucion_CTF_Cracking_John_Hashcat.docx`](./Informe_Resolucion_CTF_Cracking_John_Hashcat.docx)
 
 ## 1. Portada
-| Campo Oficial de la Pauta | Información del Equipo |
+| Campo | Detalle |
 |---|---|
 | **Nombre del desafío** | Auditoría de Contraseñas en Kali Linux (John the Ripper y Hashcat) |
 | **Integrantes** | Eduardo Manzano Castillo |
@@ -67,7 +67,7 @@ Ambas credenciales fueron validadas contra sus respectivos artefactos criptográ
 Un punto crítico fue verificar el contenido real de h2.txt ($6$ = modo 1800, sha512crypt) en lugar de asumir MD5 (-m 0). Mitigación real: usar cifrado AES-256 en archivos comprimidos, reemplazar políticas predecibles por passphrases largas (>=15 caracteres) y emplear Argon2id o bcrypt.
 
 ## 10. Análisis ético
-Todas las pruebas descritas en este informe se ejecutaron estrictamente sobre el escenario académico aislado y autorizado por el docente. Aplicar técnicas de inspección forense, auditoría de contraseñas, intercepción HTTP o enumeración de servicios sobre infraestructura ajena sin consentimiento expreso y por escrito constituye un ilícito penal sancionado en Chile por la **Ley N.º 21.459 sobre Delitos Informáticos**.
+Todas las pruebas descritas en este informe se ejecutaron estrictamente sobre el entorno de laboratorio aislado y autorizado. Aplicar técnicas de inspección forense, auditoría de contraseñas, intercepción HTTP o enumeración de servicios sobre infraestructura ajena sin consentimiento expreso y por escrito constituye un ilícito penal sancionado en Chile por la **Ley N.º 21.459 sobre Delitos Informáticos**.
 
 ## 11. Conclusiones
 Las contraseñas basadas en palabras de diccionario o patrones corporativos rígidos son recuperables rápidamente cuando el atacante conoce la estructura; la entropía real depende de la longitud e impredecibilidad.

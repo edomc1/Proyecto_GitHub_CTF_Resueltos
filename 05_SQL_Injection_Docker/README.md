@@ -1,9 +1,9 @@
 # Laboratorio SQL Injection de Dos Niveles (Docker + PHP PDO + MariaDB)
 
-> **Documento Word descargable (formato oficial):** [`Informe_Resolucion_CTF_SQL_Injection.docx`](./Informe_Resolucion_CTF_SQL_Injection.docx)
+> **Informe técnico en Word:** [`Informe_Resolucion_CTF_SQL_Injection.docx`](./Informe_Resolucion_CTF_SQL_Injection.docx)
 
 ## 1. Portada
-| Campo Oficial de la Pauta | Información del Equipo |
+| Campo | Detalle |
 |---|---|
 | **Nombre del desafío** | Laboratorio SQL Injection de Dos Niveles (Docker + PHP PDO + MariaDB) |
 | **Integrantes** | Eduardo Manzano Castillo |
@@ -70,7 +70,7 @@ Las dos banderas didácticas se obtuvieron exclusivamente en los formularios vul
 El contraste lado a lado evidencia que el fallo radica en mezclar datos no confiables con instrucciones SQL. Mitigación real: usar siempre sentencias preparadas (PDO::prepare con ATTR_EMULATE_PREPARES = false), verificar contraseñas con bcrypt/Argon2id (password_verify) y aplicar mínimo privilegio en la cuenta de base de datos.
 
 ## 10. Análisis ético
-Todas las pruebas descritas en este informe se ejecutaron estrictamente sobre el escenario académico aislado y autorizado por el docente. Aplicar técnicas de inspección forense, auditoría de contraseñas, intercepción HTTP o enumeración de servicios sobre infraestructura ajena sin consentimiento expreso y por escrito constituye un ilícito penal sancionado en Chile por la **Ley N.º 21.459 sobre Delitos Informáticos**.
+Todas las pruebas descritas en este informe se ejecutaron estrictamente sobre el entorno de laboratorio aislado y autorizado. Aplicar técnicas de inspección forense, auditoría de contraseñas, intercepción HTTP o enumeración de servicios sobre infraestructura ajena sin consentimiento expreso y por escrito constituye un ilícito penal sancionado en Chile por la **Ley N.º 21.459 sobre Delitos Informáticos**.
 
 ## 11. Conclusiones
 Las consultas parametrizadas fijan la estructura sintáctica del SQL antes de recibir los datos, neutralizando por completo la inyección de operadores y comentarios.

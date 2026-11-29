@@ -1,9 +1,9 @@
 # Análisis de Tráfico de Red: Captura de Login HTTP No Seguro con Wireshark
 
-> **Documento Word descargable (formato oficial):** [`Informe_Resolucion_CTF_Wireshark_HTTP.docx`](./Informe_Resolucion_CTF_Wireshark_HTTP.docx)
+> **Informe técnico en Word:** [`Informe_Resolucion_CTF_Wireshark_HTTP.docx`](./Informe_Resolucion_CTF_Wireshark_HTTP.docx)
 
 ## 1. Portada
-| Campo Oficial de la Pauta | Información del Equipo |
+| Campo | Detalle |
 |---|---|
 | **Nombre del desafío** | Análisis de Tráfico de Red: Captura de Login HTTP No Seguro con Wireshark |
 | **Integrantes** | Eduardo Manzano Castillo |
@@ -65,7 +65,7 @@ Respuestas exactas a las tres interrogantes planteadas en el desafío:
 HTTP transmite encabezados y cuerpos POST en claro a través de la red, exponiéndolos ante cualquier captura pasiva en el mismo segmento. Mitigación real: migrar obligatoriamente a HTTPS (TLS 1.3), configurar cabeceras HSTS y redirigir todo tráfico del puerto 80 al 443.
 
 ## 10. Análisis ético
-Todas las pruebas descritas en este informe se ejecutaron estrictamente sobre el escenario académico aislado y autorizado por el docente. Aplicar técnicas de inspección forense, auditoría de contraseñas, intercepción HTTP o enumeración de servicios sobre infraestructura ajena sin consentimiento expreso y por escrito constituye un ilícito penal sancionado en Chile por la **Ley N.º 21.459 sobre Delitos Informáticos**.
+Todas las pruebas descritas en este informe se ejecutaron estrictamente sobre el entorno de laboratorio aislado y autorizado. Aplicar técnicas de inspección forense, auditoría de contraseñas, intercepción HTTP o enumeración de servicios sobre infraestructura ajena sin consentimiento expreso y por escrito constituye un ilícito penal sancionado en Chile por la **Ley N.º 21.459 sobre Delitos Informáticos**.
 
 ## 11. Conclusiones
 Cualquier formulario de autenticación transmitido sobre HTTP carece de confidencialidad; el cifrado de transporte TLS es indispensable incluso en redes internas.

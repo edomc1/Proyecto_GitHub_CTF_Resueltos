@@ -1,9 +1,9 @@
 # Operación Anatidae: La Huella Digital del Pato (Análisis Forense con ExifTool)
 
-> **Documento Word descargable (formato oficial):** [`Informe_Resolucion_CTF_ExifTool_Anatidae.docx`](./Informe_Resolucion_CTF_ExifTool_Anatidae.docx)
+> **Informe técnico en Word:** [`Informe_Resolucion_CTF_ExifTool_Anatidae.docx`](./Informe_Resolucion_CTF_ExifTool_Anatidae.docx)
 
 ## 1. Portada
-| Campo Oficial de la Pauta | Información del Equipo |
+| Campo | Detalle |
 |---|---|
 | **Nombre del desafío** | Operación Anatidae: La Huella Digital del Pato (Análisis Forense con ExifTool) |
 | **Integrantes** | Eduardo Manzano Castillo |
@@ -85,7 +85,7 @@ Integrando los cuatro hallazgos forenses verificados en las misiones 1 a 4 y sig
 Trabajar directamente sobre el archivo original de 4,26 MB sin pasar por compresión de mensajería fue determinante para preservar los bloques APP1 EXIF y XMP. La ausencia de MakerNotes de Samsung combinada con el registro XMP de Adobe Photoshop 25.0 confirma manipulación posterior a la captura. Mitigación real: eliminar metadatos sensibles antes de publicar imágenes mediante exiftool -all= archivo.jpg.
 
 ## 10. Análisis ético
-Todas las pruebas descritas en este informe se ejecutaron estrictamente sobre el escenario académico aislado y autorizado por el docente. Aplicar técnicas de inspección forense, auditoría de contraseñas, intercepción HTTP o enumeración de servicios sobre infraestructura ajena sin consentimiento expreso y por escrito constituye un ilícito penal sancionado en Chile por la **Ley N.º 21.459 sobre Delitos Informáticos**.
+Todas las pruebas descritas en este informe se ejecutaron estrictamente sobre el entorno de laboratorio aislado y autorizado. Aplicar técnicas de inspección forense, auditoría de contraseñas, intercepción HTTP o enumeración de servicios sobre infraestructura ajena sin consentimiento expreso y por escrito constituye un ilícito penal sancionado en Chile por la **Ley N.º 21.459 sobre Delitos Informáticos**.
 
 ## 11. Conclusiones
 El análisis forense de metadatos EXIF y XMP permitió reconstruir con exactitud cuándo, con qué dispositivo/lente y en qué coordenada exacta se tomó la fotografía, además de probar su paso por software de edición.
