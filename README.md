@@ -22,3 +22,9 @@ Cada carpeta contiene:
 | 07 | [**La FLAG perdida (Proxy HTTP)**](./07_Burp_Suite_Seguridad_Web/) | Burp Suite Community (`Proxy -> Pretty`) | `CTF{PHP_SQLi_Byp4ss_M4st3r}` |
 | 08 | [**Operación Anatidae (`20261006_143910.jpg`)**](./08_ExifTool_Operacion_Anatidae/) | `exiftool`, `sha256sum` | `SM-S918B`, `-29.9027, -71.2520`, `Adobe Photoshop 25.0 (Windows)` |
 | 09 | [**ORION-7 (`Gobuster`)**](./09_Gobuster_ORION_7/) | `gobuster` (`dir`, `-x bak`, `-a`), `curl`, `base64` | `FLAG{n4d4_3st4_0cult0}` |
+
+---
+
+## Nota de Transparencia
+
+La redacción, estructuración y formato de la documentación técnica de este repositorio fueron elaborados con apoyo de **Inteligencia Artificial (IA)** a partir de la ejecución y validación práctica de los desafíos en el entorno de laboratorio.
