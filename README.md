@@ -1,6 +1,6 @@
 # Portafolio Completo de Resolución de Desafíos CTF (9/9) — Ciberseguridad Avanzada
 
-Repositorio académico con la totalidad de los **9 desafíos Capture The Flag (CTF) y laboratorios prácticos** del curso resueltos, verificados y documentados en entornos locales, aislados y autorizados.
+Repositorio con la totalidad de los **9 desafíos Capture The Flag (CTF) y laboratorios prácticos** del curso resueltos, verificados y documentados en entornos locales, aislados y autorizados.
 
 Cada carpeta contiene:
 - **Informe renderizado en GitHub (`README.md`)** con las capturas incrustadas para revisión directa en el navegador.
